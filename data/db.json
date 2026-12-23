@@ -1,0 +1,588 @@
+{
+  "products": [
+    {
+      "id": "p1",
+      "name": "Aurora Wireless Headphones",
+      "category": "Electronics",
+      "price": 4499,
+      "mrp": 6999,
+      "rating": 4.7,
+      "reviews": 214,
+      "stock": 23,
+      "badge": "Bestseller",
+      "featured": true,
+      "image": "/images/products/headphones.jpg",
+      "description": "Sink into rich, detailed sound with soft memory-foam cushions and up to 40 hours of playtime. Made for long commutes, deep work and everything in between.",
+      "highlights": [
+        "40-hour battery life with fast USB-C charging",
+        "Active noise cancellation with transparency mode",
+        "Bluetooth 5.3 with dual-device pairing",
+        "Plush memory-foam ear cushions"
+      ],
+      "createdAt": "2026-11-28T09:00:00.000Z"
+    },
+    {
+      "id": "p2",
+      "name": "Pulse Smartwatch S2",
+      "category": "Electronics",
+      "price": 3999,
+      "mrp": 5499,
+      "rating": 4.5,
+      "reviews": 168,
+      "stock": 18,
+      "badge": "New",
+      "featured": true,
+      "image": "/images/products/smartwatch.jpg",
+      "description": "A bright AMOLED display, all-day health tracking and a battery that keeps up with your week. Your notifications, workouts and wellbeing on one sleek screen.",
+      "highlights": [
+        "1.43-inch AMOLED always-on display",
+        "Heart rate, SpO2 and sleep tracking",
+        "Up to 7 days of battery life",
+        "100+ sports modes with 5 ATM water resistance"
+      ],
+      "createdAt": "2026-12-12T09:00:00.000Z"
+    },
+    {
+      "id": "p3",
+      "name": "Echo Mini Bluetooth Speaker",
+      "category": "Electronics",
+      "price": 1999,
+      "mrp": 2999,
+      "rating": 4.4,
+      "reviews": 96,
+      "stock": 32,
+      "badge": "",
+      "featured": false,
+      "image": "/images/products/speaker.jpg",
+      "description": "Big, warm sound in a palm-sized body. Toss it in your bag and take the party from the balcony to the beach.",
+      "highlights": [
+        "12 hours of playtime on a single charge",
+        "IPX6 splash-proof fabric body",
+        "Deep bass with dual passive radiators",
+        "Pair two speakers for stereo sound"
+      ],
+      "createdAt": "2026-10-20T09:00:00.000Z"
+    },
+    {
+      "id": "p4",
+      "name": "Retro Instant Camera",
+      "category": "Electronics",
+      "price": 5499,
+      "mrp": 6999,
+      "rating": 4.6,
+      "reviews": 74,
+      "stock": 12,
+      "badge": "Trending",
+      "featured": true,
+      "image": "/images/products/camera.jpg",
+      "description": "Turn everyday moments into prints you can hold. A retro-inspired instant camera with automatic exposure and a selfie mirror.",
+      "highlights": [
+        "Prints credit-card sized photos in seconds",
+        "Auto exposure for bright, true-to-life prints",
+        "Selfie mirror and close-up lens included",
+        "Rechargeable battery with USB-C charging"
+      ],
+      "createdAt": "2026-12-05T09:00:00.000Z"
+    },
+    {
+      "id": "p5",
+      "name": "Blue Linen-Blend Shirt",
+      "category": "Fashion",
+      "price": 1299,
+      "mrp": 1999,
+      "rating": 4.4,
+      "reviews": 132,
+      "stock": 40,
+      "badge": "",
+      "featured": false,
+      "image": "/images/products/shirt.jpg",
+      "description": "A breezy linen-blend shirt with tiny heart motifs and a relaxed fit. Easy to dress up for work or roll up for the weekend.",
+      "highlights": [
+        "Breathable cotton-linen blend fabric",
+        "Relaxed fit with curved hem",
+        "Full sleeves with buttoned cuffs",
+        "Machine washable, colour-safe dye"
+      ],
+      "createdAt": "2026-09-18T09:00:00.000Z"
+    },
+    {
+      "id": "p6",
+      "name": "Court Classic Sneakers",
+      "category": "Fashion",
+      "price": 2799,
+      "mrp": 3999,
+      "rating": 4.6,
+      "reviews": 205,
+      "stock": 22,
+      "badge": "Bestseller",
+      "featured": true,
+      "image": "/images/products/sneakers.jpg",
+      "description": "Clean lines, cushioned comfort and a silhouette that goes with everything. Your new everyday sneakers are here.",
+      "highlights": [
+        "Cushioned insole for all-day comfort",
+        "Durable rubber outsole with grip tread",
+        "Breathable knit upper with lace-up fit",
+        "Lightweight design, only 270 g per shoe"
+      ],
+      "createdAt": "2026-11-02T09:00:00.000Z"
+    },
+    {
+      "id": "p7",
+      "name": "Heritage Leather Jacket",
+      "category": "Fashion",
+      "price": 5999,
+      "mrp": 8999,
+      "rating": 4.7,
+      "reviews": 58,
+      "stock": 9,
+      "badge": "Limited",
+      "featured": false,
+      "image": "/images/products/jacket.jpg",
+      "description": "A timeless biker jacket crafted from supple leather. It only gets better with every wear.",
+      "highlights": [
+        "100% genuine leather with soft lining",
+        "Classic asymmetric zip and lapels",
+        "Multiple zip pockets for essentials",
+        "Ages beautifully with a hand-finished patina"
+      ],
+      "createdAt": "2026-10-08T09:00:00.000Z"
+    },
+    {
+      "id": "p8",
+      "name": "Scarlet Flow Maxi Dress",
+      "category": "Fashion",
+      "price": 2999,
+      "mrp": 4499,
+      "rating": 4.5,
+      "reviews": 64,
+      "stock": 17,
+      "badge": "",
+      "featured": true,
+      "image": "/images/products/dress.jpg",
+      "description": "Twirl-worthy and effortless. A sweeping maxi dress with a fitted bodice and a flowy skirt made for celebrations.",
+      "highlights": [
+        "Flowing floor-length silhouette",
+        "Soft, lightweight satin blend",
+        "Concealed side zip with stretch bodice",
+        "Fully lined for a smooth finish"
+      ],
+      "createdAt": "2026-11-20T09:00:00.000Z"
+    },
+    {
+      "id": "p9",
+      "name": "Ivy Tote Handbag",
+      "category": "Accessories",
+      "price": 2499,
+      "mrp": 3499,
+      "rating": 4.5,
+      "reviews": 89,
+      "stock": 15,
+      "badge": "Bestseller",
+      "featured": true,
+      "image": "/images/products/handbag.jpg",
+      "description": "A structured everyday tote that holds your laptop, lunch and little luxuries without losing its shape.",
+      "highlights": [
+        "Fits a 14-inch laptop with room to spare",
+        "Vegan leather with soft suede lining",
+        "Zip closure and three inner pockets",
+        "Detachable, adjustable shoulder strap"
+      ],
+      "createdAt": "2026-10-28T09:00:00.000Z"
+    },
+    {
+      "id": "p10",
+      "name": "Metro Aviator Sunglasses",
+      "category": "Accessories",
+      "price": 1499,
+      "mrp": 2299,
+      "rating": 4.4,
+      "reviews": 111,
+      "stock": 28,
+      "badge": "",
+      "featured": false,
+      "image": "/images/products/sunglasses.jpg",
+      "description": "Classic aviators with a modern, lightweight frame. UV400 lenses that keep the glare out and your style sharp.",
+      "highlights": [
+        "UV400 polarised lenses",
+        "Lightweight brushed metal frame",
+        "Anti-glare and scratch-resistant coating",
+        "Hard case and microfibre cloth included"
+      ],
+      "createdAt": "2026-08-15T09:00:00.000Z"
+    },
+    {
+      "id": "p11",
+      "name": "Trail Laptop Backpack",
+      "category": "Accessories",
+      "price": 1899,
+      "mrp": 2799,
+      "rating": 4.5,
+      "reviews": 143,
+      "stock": 26,
+      "badge": "",
+      "featured": false,
+      "image": "/images/products/backpack.jpg",
+      "description": "From morning commutes to weekend escapes. A water-resistant backpack with thoughtful pockets and padded comfort.",
+      "highlights": [
+        "Padded sleeve for laptops up to 15.6 inches",
+        "Water-resistant nylon with YKK zips",
+        "Hidden anti-theft back pocket",
+        "Breathable padded shoulder straps"
+      ],
+      "createdAt": "2026-09-25T09:00:00.000Z"
+    },
+    {
+      "id": "p12",
+      "name": "Minimal Leather Wallet",
+      "category": "Accessories",
+      "price": 899,
+      "mrp": 1299,
+      "rating": 4.3,
+      "reviews": 76,
+      "stock": 35,
+      "badge": "",
+      "featured": false,
+      "image": "/images/products/wallet.jpg",
+      "description": "Slim, smart and handcrafted. Six card slots, a full-length note compartment and RFID protection in a pocket-friendly profile.",
+      "highlights": [
+        "Handcrafted full-grain leather",
+        "RFID-blocking layer protects your cards",
+        "Six card slots and two hidden pockets",
+        "Slim 9 mm profile"
+      ],
+      "createdAt": "2026-07-11T09:00:00.000Z"
+    },
+    {
+      "id": "p13",
+      "name": "Halo Bedside Lamp",
+      "category": "Home & Living",
+      "price": 1799,
+      "mrp": 2499,
+      "rating": 4.6,
+      "reviews": 82,
+      "stock": 20,
+      "badge": "",
+      "featured": true,
+      "image": "/images/products/lamp.jpg",
+      "description": "A soft pool of warm light for slow evenings. Minimal, calming and right at home on any bedside table.",
+      "highlights": [
+        "Three-step touch dimmer",
+        "Warm 2700K LED bulb included",
+        "Matte powder-coated metal base",
+        "1.5 m braided cord with inline switch"
+      ],
+      "createdAt": "2026-11-10T09:00:00.000Z"
+    },
+    {
+      "id": "p14",
+      "name": "Stoneware Coffee Mug Set",
+      "category": "Home & Living",
+      "price": 999,
+      "mrp": 1499,
+      "rating": 4.5,
+      "reviews": 124,
+      "stock": 44,
+      "badge": "",
+      "featured": false,
+      "image": "/images/products/mug.jpg",
+      "description": "Your morning chai deserves a better mug. A set of two hand-glazed stoneware mugs with a comfortable thumb-rest handle.",
+      "highlights": [
+        "Set of two 350 ml mugs",
+        "Hand-glazed stoneware ceramic",
+        "Microwave and dishwasher safe",
+        "Lead-free, food-grade glaze"
+      ],
+      "createdAt": "2026-08-30T09:00:00.000Z"
+    },
+    {
+      "id": "p15",
+      "name": "Cloud Soft Cotton Pillow",
+      "category": "Home & Living",
+      "price": 1199,
+      "mrp": 1699,
+      "rating": 4.5,
+      "reviews": 58,
+      "stock": 30,
+      "badge": "",
+      "featured": false,
+      "image": "/images/products/blanket.jpg",
+      "description": "Plump, breathable and oh-so-hugging. A microfibre-filled pillow with a soft cotton cover for deeper, cooler sleep.",
+      "highlights": [
+        "Hypoallergenic microfibre filling",
+        "100% breathable cotton cover",
+        "Medium-firm support for side and back sleepers",
+        "Removable, machine-washable cover"
+      ],
+      "createdAt": "2026-10-15T09:00:00.000Z"
+    },
+    {
+      "id": "p16",
+      "name": "Ceramic Planter Trio",
+      "category": "Home & Living",
+      "price": 1399,
+      "mrp": 1999,
+      "rating": 4.4,
+      "reviews": 41,
+      "stock": 19,
+      "badge": "",
+      "featured": false,
+      "image": "/images/products/planter.jpg",
+      "description": "Three hand-thrown planters in earthy tones. Bring a little green calm to your windowsill or work desk.",
+      "highlights": [
+        "Set of three ceramic planters with drainage holes",
+        "Matte glazed finish in three earthy shades",
+        "Saucers included to protect surfaces",
+        "Perfect for succulents, herbs and small indoor plants"
+      ],
+      "createdAt": "2026-09-05T09:00:00.000Z"
+    },
+    {
+      "id": "p17",
+      "name": "Glow Ritual Vitamin C Serum",
+      "category": "Beauty",
+      "price": 899,
+      "mrp": 1299,
+      "rating": 4.6,
+      "reviews": 231,
+      "stock": 50,
+      "badge": "Bestseller",
+      "featured": true,
+      "image": "/images/products/serum.jpg",
+      "description": "A daily brightening serum with 10% vitamin C, hyaluronic acid and green tea. Wake up to skin that looks fresh and well-rested.",
+      "highlights": [
+        "10% stabilised vitamin C (ethyl ascorbic acid)",
+        "Hyaluronic acid for 24-hour hydration",
+        "Dermatologically tested, suitable for all skin types",
+        "Fragrance-free, paraben-free and cruelty-free"
+      ],
+      "createdAt": "2026-11-22T09:00:00.000Z"
+    },
+    {
+      "id": "p18",
+      "name": "Botanica Eau de Parfum",
+      "category": "Beauty",
+      "price": 2699,
+      "mrp": 3599,
+      "rating": 4.7,
+      "reviews": 87,
+      "stock": 16,
+      "badge": "",
+      "featured": false,
+      "image": "/images/products/perfume.jpg",
+      "description": "A green, floral fragrance that feels like a walk through a garden after rain. Bergamot, jasmine and warm cedar in a beautiful glass bottle.",
+      "highlights": [
+        "Top notes: bergamot, pear and green leaves",
+        "Heart notes: jasmine, rose and lily of the valley",
+        "Base notes: cedarwood, musk and amber",
+        "Long-lasting 50 ml eau de parfum"
+      ],
+      "createdAt": "2026-10-02T09:00:00.000Z"
+    },
+    {
+      "id": "p19",
+      "name": "Velvet Matte Lipstick Set",
+      "category": "Beauty",
+      "price": 1199,
+      "mrp": 1699,
+      "rating": 4.4,
+      "reviews": 102,
+      "stock": 30,
+      "badge": "",
+      "featured": false,
+      "image": "/images/products/lipstick.jpg",
+      "description": "Three flattering shades in a weightless matte formula. From soft nude to bold red, one swipe is all it takes.",
+      "highlights": [
+        "Set of three full-size lipsticks",
+        "Transfer-resistant, 12-hour matte wear",
+        "Enriched with shea butter and vitamin E",
+        "Cruelty-free and vegan formula"
+      ],
+      "createdAt": "2026-09-12T09:00:00.000Z"
+    },
+    {
+      "id": "p20",
+      "name": "Flow Non-Slip Yoga Mat",
+      "category": "Sports",
+      "price": 1299,
+      "mrp": 1899,
+      "rating": 4.5,
+      "reviews": 91,
+      "stock": 25,
+      "badge": "",
+      "featured": false,
+      "image": "/images/products/yoga.jpg",
+      "description": "Find your flow on a cushioned, grippy mat that keeps every asana steady. Light enough to carry to class, thick enough to protect your joints.",
+      "highlights": [
+        "6 mm cushioned TPE construction",
+        "Non-slip texture on both sides",
+        "Alignment lines to perfect your posture",
+        "Carry strap included, 183 × 61 cm"
+      ],
+      "createdAt": "2026-08-22T09:00:00.000Z"
+    },
+    {
+      "id": "p21",
+      "name": "Peak Insulated Bottle",
+      "category": "Sports",
+      "price": 799,
+      "mrp": 1099,
+      "rating": 4.4,
+      "reviews": 136,
+      "stock": 48,
+      "badge": "",
+      "featured": false,
+      "image": "/images/products/bottle.jpg",
+      "description": "Cold for 24 hours, hot for 12. A leak-proof stainless steel bottle that fits in your car cup holder and your gym bag.",
+      "highlights": [
+        "Double-wall vacuum insulation, 750 ml",
+        "Keeps drinks cold for 24 hours or hot for 12",
+        "BPA-free leak-proof lid",
+        "Powder-coated finish for a firm grip"
+      ],
+      "createdAt": "2026-07-30T09:00:00.000Z"
+    },
+    {
+      "id": "p22",
+      "name": "Core Resistance Band Kit",
+      "category": "Sports",
+      "price": 999,
+      "mrp": 1499,
+      "rating": 4.3,
+      "reviews": 62,
+      "stock": 37,
+      "badge": "",
+      "featured": false,
+      "image": "/images/products/bands.jpg",
+      "description": "Your complete home gym in one pouch. Five resistance levels for strength, mobility and rehab work.",
+      "highlights": [
+        "Set of five latex bands, 5 to 25 kg resistance",
+        "Natural latex, snap-resistant and durable",
+        "Door anchor, handles and carry pouch included",
+        "Printed workout guide for quick routines"
+      ],
+      "createdAt": "2026-09-02T09:00:00.000Z"
+    },
+    {
+      "id": "p23",
+      "name": "Aroma Soy Candle",
+      "category": "Home & Living",
+      "price": 699,
+      "mrp": 999,
+      "rating": 4.6,
+      "reviews": 78,
+      "stock": 33,
+      "badge": "",
+      "featured": false,
+      "image": "/images/products/candle.jpg",
+      "description": "Hand-poured soy wax with notes of sandalwood, vanilla and a hint of orange peel. Light it and let the day melt away.",
+      "highlights": [
+        "100% natural soy wax, hand-poured",
+        "Up to 40 hours of clean burn time",
+        "Cotton wick, no paraffin or phthalates",
+        "Reusable amber glass jar with wooden lid"
+      ],
+      "createdAt": "2026-10-25T09:00:00.000Z"
+    },
+    {
+      "id": "p24",
+      "name": "Classic Analog Watch",
+      "category": "Accessories",
+      "price": 2999,
+      "mrp": 4499,
+      "rating": 4.5,
+      "reviews": 118,
+      "stock": 13,
+      "badge": "",
+      "featured": false,
+      "image": "/images/products/watch.jpg",
+      "description": "Understated elegance for every wrist. A slim stainless steel watch with a clean dial and a soft leather strap.",
+      "highlights": [
+        "Japanese quartz movement",
+        "Scratch-resistant mineral glass",
+        "Genuine leather strap with steel buckle",
+        "5 ATM water resistance, 2-year warranty"
+      ],
+      "createdAt": "2026-11-05T09:00:00.000Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "u-admin",
+      "name": "Aarav Mehta",
+      "email": "admin@lumora.in",
+      "phone": "9876500000",
+      "passwordHash": "$2a$10$F0xKQT53RbMt5/rTdCK4ceIxwqUfHEyX4NsOJZ/DhTlhBTCwxmYDm",
+      "role": "admin",
+      "createdAt": "2026-12-22T14:39:22.478Z"
+    },
+    {
+      "id": "u-demo",
+      "name": "Riya Sharma",
+      "email": "demo@lumora.in",
+      "phone": "9876543210",
+      "passwordHash": "$2a$10$zsHpo8iZnTkkdQZf39DqreVh7mstnoJrfWmK2RMgixA7nNh87Bu2K",
+      "role": "customer",
+      "createdAt": "2026-12-22T14:39:22.683Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_76ef281b-0",
+      "orderNumber": "LUM-YTHUVA-9225",
+      "userId": "u-demo",
+      "items": [
+        {
+          "productId": "p1",
+          "name": "Aurora Wireless Headphones",
+          "image": "/images/products/headphones.jpg",
+          "category": "Electronics",
+          "price": 4499,
+          "qty": 1
+        }
+      ],
+      "subtotal": 4499,
+      "discount": 450,
+      "shipping": 0,
+      "total": 4049,
+      "couponCode": "WELCOME10",
+      "deliveryMethod": "standard",
+      "address": {
+        "fullName": "Riya Sharma",
+        "phone": "9876543210",
+        "line1": "14, Rosewood Apartments, MG Road",
+        "line2": "Near City Park, Indiranagar",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "pincode": "560038",
+        "type": "Home"
+      },
+      "paymentMethod": "demo",
+      "paymentStatus": "paid",
+      "status": "Shipped",
+      "razorpayOrderId": null,
+      "razorpayPaymentId": "pay_demo_6d6d1ce1ebd7",
+      "createdAt": "2026-12-22T14:46:59.205Z",
+      "updatedAt": "2026-12-22T14:51:30.942Z",
+      "timeline": [
+        {
+          "status": "Order initiated",
+          "at": "2026-12-22T14:46:59.205Z"
+        },
+        {
+          "status": "Payment received",
+          "at": "2026-12-22T14:47:29.402Z"
+        },
+        {
+          "status": "Order confirmed",
+          "at": "2026-12-22T14:47:29.402Z"
+        },
+        {
+          "status": "Order shipped",
+          "at": "2026-12-22T14:51:30.942Z"
+        }
+      ],
+      "demoMethod": "upi"
+    }
+  ],
+  "subscribers": []
+}

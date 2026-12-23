@@ -1,0 +1,9 @@
+@import './styles/base.css';
+@import './styles/home.css';
+@import './styles/shop.css';
+@import './styles/product.css';
+@import './styles/cart.css';
+@import './styles/checkout.css';
+@import './styles/account.css';
+@import './styles/admin.css';
+@import './styles/responsive.css';
