@@ -120,7 +120,7 @@ export default function Home() {
             <div className="hero-image-wrap">
               <img
                 className="hero-img"
-                src="/images/hero.png"
+                src={`${import.meta.env.BASE_URL}images/hero.png`}
                 alt="A collection of Lumora lifestyle products, including headphones, a lamp and home accents, on a warm cream background"
               />
             </div>
@@ -232,7 +232,7 @@ export default function Home() {
           <Link
             to="/shop?category=Home%20%26%20Living"
             className="promo-card"
-            style={{ backgroundImage: "url('/images/products/lamp.jpg')" }}
+            style={{ backgroundImage: "url(${import.meta.env.BASE_URL}images/products/lamp.jpg)" }}
           >
             <div className="promo-content">
               <span className="eyebrow light">Home &amp; Living</span>
@@ -249,7 +249,7 @@ export default function Home() {
           <Link
             to="/shop?category=Beauty"
             className="promo-card"
-            style={{ backgroundImage: "url('/images/products/serum.jpg')" }}
+            style={{ backgroundImage: "url(${import.meta.env.BASE_URL}images/products/serum.jpg)" }}
           >
             <div className="promo-content">
               <span className="eyebrow light">Beauty</span>

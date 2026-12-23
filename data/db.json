@@ -11,7 +11,7 @@
       "stock": 23,
       "badge": "Bestseller",
       "featured": true,
-      "image": "/images/products/headphones.jpg",
+      "image": "images/products/headphones.jpg",
       "description": "Sink into rich, detailed sound with soft memory-foam cushions and up to 40 hours of playtime. Made for long commutes, deep work and everything in between.",
       "highlights": [
         "40-hour battery life with fast USB-C charging",
@@ -32,7 +32,7 @@
       "stock": 18,
       "badge": "New",
       "featured": true,
-      "image": "/images/products/smartwatch.jpg",
+      "image": "images/products/smartwatch.jpg",
       "description": "A bright AMOLED display, all-day health tracking and a battery that keeps up with your week. Your notifications, workouts and wellbeing on one sleek screen.",
       "highlights": [
         "1.43-inch AMOLED always-on display",
@@ -53,7 +53,7 @@
       "stock": 32,
       "badge": "",
       "featured": false,
-      "image": "/images/products/speaker.jpg",
+      "image": "images/products/speaker.jpg",
       "description": "Big, warm sound in a palm-sized body. Toss it in your bag and take the party from the balcony to the beach.",
       "highlights": [
         "12 hours of playtime on a single charge",
@@ -74,7 +74,7 @@
       "stock": 12,
       "badge": "Trending",
       "featured": true,
-      "image": "/images/products/camera.jpg",
+      "image": "images/products/camera.jpg",
       "description": "Turn everyday moments into prints you can hold. A retro-inspired instant camera with automatic exposure and a selfie mirror.",
       "highlights": [
         "Prints credit-card sized photos in seconds",
@@ -95,7 +95,7 @@
       "stock": 40,
       "badge": "",
       "featured": false,
-      "image": "/images/products/shirt.jpg",
+      "image": "images/products/shirt.jpg",
       "description": "A breezy linen-blend shirt with tiny heart motifs and a relaxed fit. Easy to dress up for work or roll up for the weekend.",
       "highlights": [
         "Breathable cotton-linen blend fabric",
@@ -116,7 +116,7 @@
       "stock": 22,
       "badge": "Bestseller",
       "featured": true,
-      "image": "/images/products/sneakers.jpg",
+      "image": "images/products/sneakers.jpg",
       "description": "Clean lines, cushioned comfort and a silhouette that goes with everything. Your new everyday sneakers are here.",
       "highlights": [
         "Cushioned insole for all-day comfort",
@@ -137,7 +137,7 @@
       "stock": 9,
       "badge": "Limited",
       "featured": false,
-      "image": "/images/products/jacket.jpg",
+      "image": "images/products/jacket.jpg",
       "description": "A timeless biker jacket crafted from supple leather. It only gets better with every wear.",
       "highlights": [
         "100% genuine leather with soft lining",
@@ -158,7 +158,7 @@
       "stock": 17,
       "badge": "",
       "featured": true,
-      "image": "/images/products/dress.jpg",
+      "image": "images/products/dress.jpg",
       "description": "Twirl-worthy and effortless. A sweeping maxi dress with a fitted bodice and a flowy skirt made for celebrations.",
       "highlights": [
         "Flowing floor-length silhouette",
@@ -179,7 +179,7 @@
       "stock": 15,
       "badge": "Bestseller",
       "featured": true,
-      "image": "/images/products/handbag.jpg",
+      "image": "images/products/handbag.jpg",
       "description": "A structured everyday tote that holds your laptop, lunch and little luxuries without losing its shape.",
       "highlights": [
         "Fits a 14-inch laptop with room to spare",
@@ -200,7 +200,7 @@
       "stock": 28,
       "badge": "",
       "featured": false,
-      "image": "/images/products/sunglasses.jpg",
+      "image": "images/products/sunglasses.jpg",
       "description": "Classic aviators with a modern, lightweight frame. UV400 lenses that keep the glare out and your style sharp.",
       "highlights": [
         "UV400 polarised lenses",
@@ -221,7 +221,7 @@
       "stock": 26,
       "badge": "",
       "featured": false,
-      "image": "/images/products/backpack.jpg",
+      "image": "images/products/backpack.jpg",
       "description": "From morning commutes to weekend escapes. A water-resistant backpack with thoughtful pockets and padded comfort.",
       "highlights": [
         "Padded sleeve for laptops up to 15.6 inches",
@@ -242,7 +242,7 @@
       "stock": 35,
       "badge": "",
       "featured": false,
-      "image": "/images/products/wallet.jpg",
+      "image": "images/products/wallet.jpg",
       "description": "Slim, smart and handcrafted. Six card slots, a full-length note compartment and RFID protection in a pocket-friendly profile.",
       "highlights": [
         "Handcrafted full-grain leather",
@@ -263,7 +263,7 @@
       "stock": 20,
       "badge": "",
       "featured": true,
-      "image": "/images/products/lamp.jpg",
+      "image": "images/products/lamp.jpg",
       "description": "A soft pool of warm light for slow evenings. Minimal, calming and right at home on any bedside table.",
       "highlights": [
         "Three-step touch dimmer",
@@ -284,7 +284,7 @@
       "stock": 44,
       "badge": "",
       "featured": false,
-      "image": "/images/products/mug.jpg",
+      "image": "images/products/mug.jpg",
       "description": "Your morning chai deserves a better mug. A set of two hand-glazed stoneware mugs with a comfortable thumb-rest handle.",
       "highlights": [
         "Set of two 350 ml mugs",
@@ -305,7 +305,7 @@
       "stock": 30,
       "badge": "",
       "featured": false,
-      "image": "/images/products/blanket.jpg",
+      "image": "images/products/blanket.jpg",
       "description": "Plump, breathable and oh-so-hugging. A microfibre-filled pillow with a soft cotton cover for deeper, cooler sleep.",
       "highlights": [
         "Hypoallergenic microfibre filling",
@@ -326,7 +326,7 @@
       "stock": 19,
       "badge": "",
       "featured": false,
-      "image": "/images/products/planter.jpg",
+      "image": "images/products/planter.jpg",
       "description": "Three hand-thrown planters in earthy tones. Bring a little green calm to your windowsill or work desk.",
       "highlights": [
         "Set of three ceramic planters with drainage holes",
@@ -347,7 +347,7 @@
       "stock": 50,
       "badge": "Bestseller",
       "featured": true,
-      "image": "/images/products/serum.jpg",
+      "image": "images/products/serum.jpg",
       "description": "A daily brightening serum with 10% vitamin C, hyaluronic acid and green tea. Wake up to skin that looks fresh and well-rested.",
       "highlights": [
         "10% stabilised vitamin C (ethyl ascorbic acid)",
@@ -368,7 +368,7 @@
       "stock": 16,
       "badge": "",
       "featured": false,
-      "image": "/images/products/perfume.jpg",
+      "image": "images/products/perfume.jpg",
       "description": "A green, floral fragrance that feels like a walk through a garden after rain. Bergamot, jasmine and warm cedar in a beautiful glass bottle.",
       "highlights": [
         "Top notes: bergamot, pear and green leaves",
@@ -389,7 +389,7 @@
       "stock": 30,
       "badge": "",
       "featured": false,
-      "image": "/images/products/lipstick.jpg",
+      "image": "images/products/lipstick.jpg",
       "description": "Three flattering shades in a weightless matte formula. From soft nude to bold red, one swipe is all it takes.",
       "highlights": [
         "Set of three full-size lipsticks",
@@ -410,7 +410,7 @@
       "stock": 25,
       "badge": "",
       "featured": false,
-      "image": "/images/products/yoga.jpg",
+      "image": "images/products/yoga.jpg",
       "description": "Find your flow on a cushioned, grippy mat that keeps every asana steady. Light enough to carry to class, thick enough to protect your joints.",
       "highlights": [
         "6 mm cushioned TPE construction",
@@ -431,7 +431,7 @@
       "stock": 48,
       "badge": "",
       "featured": false,
-      "image": "/images/products/bottle.jpg",
+      "image": "images/products/bottle.jpg",
       "description": "Cold for 24 hours, hot for 12. A leak-proof stainless steel bottle that fits in your car cup holder and your gym bag.",
       "highlights": [
         "Double-wall vacuum insulation, 750 ml",
@@ -452,7 +452,7 @@
       "stock": 37,
       "badge": "",
       "featured": false,
-      "image": "/images/products/bands.jpg",
+      "image": "images/products/bands.jpg",
       "description": "Your complete home gym in one pouch. Five resistance levels for strength, mobility and rehab work.",
       "highlights": [
         "Set of five latex bands, 5 to 25 kg resistance",
@@ -473,7 +473,7 @@
       "stock": 33,
       "badge": "",
       "featured": false,
-      "image": "/images/products/candle.jpg",
+      "image": "images/products/candle.jpg",
       "description": "Hand-poured soy wax with notes of sandalwood, vanilla and a hint of orange peel. Light it and let the day melt away.",
       "highlights": [
         "100% natural soy wax, hand-poured",
@@ -494,7 +494,7 @@
       "stock": 13,
       "badge": "",
       "featured": false,
-      "image": "/images/products/watch.jpg",
+      "image": "images/products/watch.jpg",
       "description": "Understated elegance for every wrist. A slim stainless steel watch with a clean dial and a soft leather strap.",
       "highlights": [
         "Japanese quartz movement",
@@ -534,7 +534,7 @@
         {
           "productId": "p1",
           "name": "Aurora Wireless Headphones",
-          "image": "/images/products/headphones.jpg",
+          "image": "images/products/headphones.jpg",
           "category": "Electronics",
           "price": 4499,
           "qty": 1

@@ -30,7 +30,7 @@ function ProductFormModal({ product, categories, onClose, onSaved }) {
     mrp: product?.mrp ?? '',
     stock: product?.stock ?? '',
     badge: product?.badge || '',
-    image: product?.image || '/images/products/lamp.jpg',
+    image: product?.image || `${import.meta.env.BASE_URL}images/products/lamp.jpg`,
     description: product?.description || '',
     highlights: (product?.highlights || []).join('\n'),
     featured: Boolean(product?.featured),
