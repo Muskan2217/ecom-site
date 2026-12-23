@@ -26,13 +26,21 @@ function getFallbackData(path) {
     return { product };
   }
 
-  if (cleanPath === '/meta') {
-    return (
-      rawDb.meta || {
-        categories: [...new Set(products.map((p) => p.category).filter(Boolean))],
-        currencies: ['INR', 'USD', 'GBP', 'AED'],
-      }
-    );
+ if (cleanPath === '/meta') {
+    const names = [...new Set(products.map((p) => p.category).filter(Boolean))];
+    const categories = names.map((name) => ({
+      name,
+      slug: name.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
+      image:
+        products.find((p) => p.category === name)?.image ||
+        `${BASE}images/products/backpack.jpg`,
+    }));
+
+    return {
+      ...(rawDb.meta || {}),
+      categories,
+      currencies: rawDb.meta?.currencies || ['INR', 'USD', 'GBP', 'AED'],
+    };
   }
 
   return { products, meta: rawDb.meta || {} };
