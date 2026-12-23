@@ -232,7 +232,7 @@ export default function Home() {
           <Link
             to="/shop?category=Home%20%26%20Living"
             className="promo-card"
-            style={{ backgroundImage: "url(${import.meta.env.BASE_URL}images/products/lamp.jpg)" }}
+            style={{ backgroundImage: `url(${import.meta.env.BASE_URL}images/products/lamp.jpg)` }}
           >
             <div className="promo-content">
               <span className="eyebrow light">Home &amp; Living</span>
@@ -249,7 +249,7 @@ export default function Home() {
           <Link
             to="/shop?category=Beauty"
             className="promo-card"
-            style={{ backgroundImage: "url(${import.meta.env.BASE_URL}images/products/serum.jpg)" }}
+            sstyle={{ backgroundImage: `url(${import.meta.env.BASE_URL}images/products/serum.jpg)` }}
           >
             <div className="promo-content">
               <span className="eyebrow light">Beauty</span>
